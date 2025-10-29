@@ -20,7 +20,7 @@ const TextNode = ({ data }: NodeProps) => {
 
 	return (
 		<Card className={"w-64 py-0 overflow-hidden" + (selected ? " outline-blue-500 outline-2" : "")}>
-			<Handle type="target" position={Position.Top} className="w-3 h-3 bg-blue-500" />
+			<Handle type="target" position={Position.Left} className="w-3 h-3 bg-blue-500" />
 			<CardHeader className="bg-cyan-200 pt-2">
 				<CardTitle className="text-sm">
 					<MessageSquareText className="inline-block mr-1 scale-75" />
@@ -37,7 +37,7 @@ const TextNode = ({ data }: NodeProps) => {
 					{text || "Click to edit message..."}
 				</div>
 			</CardContent>
-			<Handle type="source" position={Position.Bottom} className="w-3 h-3 bg-blue-500" />
+			<Handle type="source" position={Position.Right} className="w-3 h-3 bg-blue-500" />
 		</Card>
 	);
 };
