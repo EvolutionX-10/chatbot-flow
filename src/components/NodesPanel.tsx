@@ -13,7 +13,7 @@ const NodesPanel = () => {
 	};
 
 	return (
-		<Card className="min-w-64 h-full">
+		<Card className="min-w-64 h-full animate-in slide-in-from-left duration-300">
 			<CardHeader>
 				<CardTitle>Nodes Panel</CardTitle>
 			</CardHeader>

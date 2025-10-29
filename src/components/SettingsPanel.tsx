@@ -87,7 +87,7 @@ const SettingsPanel = ({ selectedNode, onSave, onClose, nodes, edges }: Settings
 	if (!selectedNode) return null;
 
 	return (
-		<div className="fixed top-0 right-0 h-full w-80 bg-white dark:bg-gray-900 border-l shadow-lg z-50 transform transition-transform duration-300 ease-in-out">
+		<div className="fixed top-0 right-0 h-full w-80 bg-white dark:bg-gray-900 border-l shadow-lg z-50 animate-in slide-in-from-right duration-300">
 			<Card className="h-full rounded-none border-0">
 				<CardHeader className="flex flex-row items-center justify-between">
 					<CardTitle className="text-lg">Node Settings</CardTitle>
